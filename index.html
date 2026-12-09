@@ -1,0 +1,761 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Франшиза Naceks Roblox Studio — Брендированные 3D-миры и EdTech | РК и СНГ</title>
+  <meta name="description" content="Откройте студию 3D-миров в Roblox без найма разработчиков. Маржа до 60%, окупаемость за 2 месяца, сборка миров Центром за 5–12 дней, 4 готовых проекта в портфолио." />
+  <meta name="theme-color" content="#0b1120" />
+  <link rel="canonical" href="https://naceks-roblox-franchise-kz.web.app/" />
+
+  <!-- OpenGraph & Social Preview -->
+  <meta property="og:site_name" content="Naceks Roblox Studio" />
+  <meta property="og:title" content="Франшиза Naceks Roblox Studio — Брендированные 3D-миры и EdTech | РК и СНГ" />
+  <meta property="og:description" content="Зарабатывайте от 470 000 ₸ с каждой B2B-сделки. Маржа до 60%, окупаемость 2 месяца, 4 живых 3D-мира в портфолио. Вся разработка — на стороне Головного Центра." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://naceks-roblox-franchise-kz.web.app/" />
+  <meta property="og:image" content="https://naceks-roblox-franchise-kz.web.app/og-preview.jpg?v=2" />
+  <meta property="og:image:secure_url" content="https://naceks-roblox-franchise-kz.web.app/og-preview.jpg?v=2" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Франшиза Naceks Roblox Studio — 3D-миры и EdTech под ключ" />
+  <meta name="twitter:description" content="Маржа партнёра до 60%, окупаемость 2 месяца, SLA 5–12 дней. Партнёр продаёт — Центр строит 3D-миры." />
+  <meta name="twitter:image" content="https://naceks-roblox-franchise-kz.web.app/og-preview.jpg?v=2" />
+
+  <!-- Complete Root Favicons (?v=2) -->
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg?v=2" />
+  <link rel="icon" type="image/x-icon" href="./favicon.ico?v=2" />
+  <link rel="shortcut icon" href="./favicon.ico?v=2" />
+  <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32.png?v=2" />
+  <link rel="icon" type="image/png" sizes="192x192" href="./favicon-192.png?v=2" />
+  <link rel="icon" type="image/png" sizes="512x512" href="./favicon.png?v=2" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png?v=2" />
+
+  <style>
+    :root {
+      --bg: #070b16;
+      --bg2: #0f172a;
+      --card: #111827;
+      --border: rgba(148, 163, 184, 0.16);
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --cyan: #38bdf8;
+      --blue: #2563eb;
+      --gold: #f59e0b;
+      --green: #22c55e;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      overflow-x: hidden;
+    }
+    a { color: inherit; text-decoration: none; }
+    .container { max-width: 1180px; margin: 0 auto; padding: 0 20px; }
+
+    /* Navbar */
+    header {
+      position: sticky; top: 0; z-index: 50;
+      background: rgba(7, 11, 22, 0.88);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 16px; height: 70px;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 1.05rem; letter-spacing: 0.02em; }
+    .brand img { width: 34px; height: 34px; border-radius: 8px; }
+    .brand span b { color: var(--cyan); }
+    .nav-links { display: flex; gap: 20px; font-size: 0.9rem; color: var(--muted); }
+    .nav-links a:hover { color: var(--text); }
+    .nav-actions { display: flex; align-items: center; gap: 10px; }
+    .lang-switch {
+      display: inline-flex; background: var(--bg2); border: 1px solid var(--border);
+      border-radius: 10px; padding: 3px;
+    }
+    .lang-btn {
+      background: transparent; border: none; color: var(--muted); font-weight: 700;
+      font-size: 0.8rem; padding: 5px 10px; border-radius: 7px; cursor: pointer;
+    }
+    .lang-btn.active { background: var(--blue); color: #fff; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      font-weight: 700; border-radius: 12px; padding: 12px 20px; cursor: pointer;
+      border: 1px solid transparent; transition: 0.18s ease; font-size: 0.94rem;
+    }
+    .btn-primary { background: linear-gradient(135deg, var(--blue), #0284c7); color: #fff; box-shadow: 0 10px 25px rgba(37, 99, 235, 0.35); }
+    .btn-primary:hover { transform: translateY(-1px); filter: brightness(1.08); }
+    .btn-ghost { background: rgba(255,255,255,0.04); border-color: var(--border); color: var(--text); }
+    .btn-ghost:hover { border-color: var(--cyan); color: var(--cyan); }
+    .btn-sm { padding: 8px 14px; font-size: 0.84rem; border-radius: 10px; }
+
+    /* Sections */
+    section { padding: 72px 0; }
+    .sec-tag {
+      display: inline-block; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.08em;
+      text-transform: uppercase; color: var(--cyan); background: rgba(56, 189, 248, 0.1);
+      border: 1px solid rgba(56, 189, 248, 0.25); border-radius: 999px; padding: 5px 14px; margin-bottom: 14px;
+    }
+    h2 { font-size: clamp(1.7rem, 3vw, 2.35rem); line-height: 1.18; margin-bottom: 12px; }
+    .sec-lead { color: var(--muted); max-width: 720px; margin-bottom: 36px; font-size: 1.03rem; }
+
+    /* Hero */
+    .hero {
+      padding: 64px 0 72px;
+      background: radial-gradient(circle at 80% 20%, rgba(37, 99, 235, 0.22), transparent 55%),
+                  radial-gradient(circle at 10% 70%, rgba(56, 189, 248, 0.12), transparent 50%);
+    }
+    .hero-grid { display: grid; grid-template-columns: 1.12fr 0.88fr; gap: 36px; align-items: center; }
+    .hero h1 { font-size: clamp(2rem, 4.1vw, 3.15rem); line-height: 1.1; margin-bottom: 18px; }
+    .hero h1 span { color: var(--cyan); }
+    .hero p { color: #cbd5e1; font-size: 1.08rem; margin-bottom: 26px; }
+    .hero-cta { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 28px; }
+    .hero-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+    .stat-box { background: rgba(17, 24, 39, 0.85); border: 1px solid var(--border); border-radius: 14px; padding: 14px; }
+    .stat-box strong { display: block; font-size: 1.35rem; color: var(--cyan); }
+    .stat-box span { font-size: 0.82rem; color: var(--muted); }
+    .hero-media {
+      border-radius: 22px; overflow: hidden; border: 1px solid rgba(56, 189, 248, 0.3);
+      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.6); position: relative;
+    }
+    .hero-media img { width: 100%; height: auto; display: block; }
+
+    /* Grids & Cards */
+    .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+    .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+    .card {
+      background: var(--card); border: 1px solid var(--border); border-radius: 18px;
+      padding: 24px; display: flex; flex-direction: column; gap: 12px;
+    }
+    .card-img { width: 100%; aspect-ratio: 16/9; object-fit: cover; border-radius: 12px; border: 1px solid var(--border); }
+    .card h3 { font-size: 1.18rem; }
+    .card p, .card li { color: #cbd5e1; font-size: 0.94rem; }
+    .list-clean { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+    .list-clean li::before { content: "✓ "; color: var(--green); font-weight: 800; }
+
+    /* Hub & Spoke */
+    .hub-wrap { display: grid; grid-template-columns: 0.95fr 1.05fr; gap: 28px; align-items: center; }
+    .role-badge { font-size: 0.78rem; font-weight: 700; text-transform: uppercase; color: var(--gold); }
+
+    /* Portfolio cards */
+    .port-tag { font-size: 0.75rem; font-weight: 700; color: var(--cyan); background: rgba(56, 189, 248, 0.12); padding: 3px 10px; border-radius: 999px; align-self: flex-start; }
+    .port-link { margin-top: auto; color: var(--cyan); font-weight: 700; font-size: 0.9rem; display: inline-flex; align-items: center; gap: 6px; }
+    .port-link:hover { text-decoration: underline; }
+
+    /* Calculator */
+    .calc-box {
+      background: linear-gradient(145deg, #0f172a, #111827);
+      border: 1px solid rgba(56, 189, 248, 0.28); border-radius: 22px; padding: 30px;
+    }
+    .pkg-tabs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-bottom: 24px; }
+    .pkg-tab {
+      background: rgba(255,255,255,0.03); border: 1px solid var(--border); border-radius: 12px;
+      padding: 14px; text-align: left; cursor: pointer; color: var(--text); transition: 0.15s;
+    }
+    .pkg-tab.active { border-color: var(--cyan); background: rgba(56, 189, 248, 0.12); }
+    .pkg-tab strong { display: block; font-size: 1rem; margin-bottom: 3px; }
+    .pkg-tab span { font-size: 0.82rem; color: var(--muted); }
+    .sliders { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; margin-bottom: 24px; }
+    .slider-lbl { display: flex; justify-content: space-between; margin-bottom: 8px; font-size: 0.94rem; }
+    input[type=range] { width: 100%; accent-color: var(--cyan); cursor: pointer; }
+    .calc-kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+    .ckpi { background: rgba(7, 11, 22, 0.75); border: 1px solid var(--border); border-radius: 14px; padding: 16px; }
+    .ckpi .lbl { font-size: 0.8rem; color: var(--muted); margin-bottom: 6px; }
+    .ckpi .val { font-size: 1.32rem; font-weight: 800; color: var(--cyan); }
+    .ckpi.good .val { color: var(--green); }
+    .calc-note { margin-top: 14px; font-size: 0.84rem; color: var(--muted); }
+
+    /* Pricing Packages */
+    .pkg-card.featured {
+      border-color: var(--cyan);
+      background: linear-gradient(180deg, rgba(37, 99, 235, 0.15), rgba(17, 24, 39, 0.96));
+    }
+    .price-big { font-size: 1.85rem; font-weight: 800; color: var(--text); }
+    .price-sub { font-size: 0.86rem; color: var(--muted); }
+
+    /* FAQ */
+    .faq-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    details.faq-item {
+      background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 16px 20px;
+    }
+    details.faq-item summary { font-weight: 700; cursor: pointer; list-style: none; display: flex; justify-content: space-between; gap: 10px; }
+    details.faq-item summary::after { content: "+"; color: var(--cyan); font-weight: 800; }
+    details.faq-item[open] summary::after { content: "−"; }
+    details.faq-item p { margin-top: 10px; color: #cbd5e1; font-size: 0.92rem; }
+
+    /* Lead Form */
+    .lead-box {
+      background: linear-gradient(135deg, rgba(37, 99, 235, 0.2), rgba(15, 23, 42, 0.95));
+      border: 1px solid rgba(56, 189, 248, 0.35); border-radius: 22px; padding: 34px;
+      display: grid; grid-template-columns: 1fr 1fr; gap: 28px; align-items: center;
+    }
+    .form-grid { display: flex; flex-direction: column; gap: 12px; }
+    .form-grid input, .form-grid select {
+      width: 100%; padding: 13px 15px; border-radius: 12px; border: 1px solid var(--border);
+      background: #070b16; color: var(--text); font-size: 0.95rem;
+    }
+
+    footer {
+      border-top: 1px solid var(--border); padding: 32px 0; color: var(--muted); font-size: 0.86rem;
+    }
+    .foot-row { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; }
+
+    @media (max-width: 960px) {
+      .hero-grid, .hub-wrap, .grid-3, .grid-4, .lead-box, .calc-kpis, .pkg-tabs { grid-template-columns: 1fr 1fr; }
+      .nav-links { display: none; }
+    }
+    @media (max-width: 640px) {
+      section { padding: 52px 0; }
+      .hero-grid, .hub-wrap, .grid-2, .grid-3, .grid-4, .sliders, .faq-grid, .lead-box, .calc-kpis, .pkg-tabs, .hero-stats { grid-template-columns: 1fr; }
+      .nav { height: auto; padding: 12px 0; }
+      .btn-hide-mob { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a href="#top" class="brand">
+        <img src="./favicon-192.png?v=2" alt="Naceks Roblox Studio" />
+        <span>NACEKS <b>ROBLOX</b></span>
+      </a>
+      <nav class="nav-links">
+        <a href="#model" data-i18n="nav_model">Модель</a>
+        <a href="#formats" data-i18n="nav_formats">Форматы</a>
+        <a href="#portfolio" data-i18n="nav_portfolio">Портфолио</a>
+        <a href="#calc" data-i18n="nav_calc">Калькулятор</a>
+        <a href="#packages" data-i18n="nav_packages">Тарифы</a>
+        <a href="#faq" data-i18n="nav_faq">FAQ</a>
+      </nav>
+      <div class="nav-actions">
+        <div class="lang-switch" aria-label="Language">
+          <button class="lang-btn active" data-lang="ru">RU</button>
+          <button class="lang-btn" data-lang="kz">ҚАЗ</button>
+        </div>
+        <a class="btn btn-ghost btn-sm btn-hide-mob" href="https://notebooklm.google.com/notebook/751689af-c6fe-4273-bdb9-906df314b7ac" target="_blank" rel="noopener" data-i18n="nav_investor">Инвесторам</a>
+        <a class="btn btn-primary btn-sm" href="#apply" data-i18n="nav_cta">Запуск</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- 1. HERO -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="sec-tag" data-i18n="hero_tag">Франшиза 3D-миров Roblox • Казахстан и СНГ</span>
+          <h1 data-i18n="hero_h1">Откройте студию <span>брендированных 3D-миров</span> и детского EdTech за 5 дней</h1>
+          <p data-i18n="hero_p">Вы продаёте интерактивные 3D-локации для ТРЦ, ЖК, брендов и школ в своём городе — наш Головной Центр собирает, тестирует и публикует готовый мир под ключ за 5–12 дней. Без найма программистов и 3D-дизайнеров.</p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#apply" data-i18n="hero_btn_1">Запросить пилот и расчёт</a>
+            <a class="btn btn-ghost" href="#calc" data-i18n="hero_btn_2">Рассчитать прибыль</a>
+            <a class="btn btn-ghost" href="https://notebooklm.google.com/notebook/751689af-c6fe-4273-bdb9-906df314b7ac" target="_blank" rel="noopener" data-i18n="hero_btn_inv">Инвесторам (Data Room)</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-box"><strong>60%</strong><span data-i18n="stat_1">Валовая маржа партнёра с каждой B2B-сделки</span></div>
+            <div class="stat-box"><strong data-i18n="stat_2_val">2 мес.</strong><span data-i18n="stat_2">Расчётная окупаемость пакетов Стандарт и Премиум</span></div>
+            <div class="stat-box"><strong data-i18n="stat_3_val">5–12 дн.</strong><span data-i18n="stat_3">Договорной срок сборки мира в Центральной студии</span></div>
+          </div>
+        </div>
+        <div class="hero-media">
+          <img src="./assets/hero-world.jpg" alt="3D игровой павильон и Байтерек Naceks Roblox Studio" />
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. HUB AND SPOKE -->
+    <section id="model">
+      <div class="container">
+        <span class="sec-tag" data-i18n="m_tag">Архитектура Hub-and-Spoke</span>
+        <h2 data-i18n="m_h2">Чёткое разделение ролей: вы строите бизнес, Центр строит миры</h2>
+        <p class="sec-lead" data-i18n="m_lead">Вам не нужно разбираться в коде или содержать штат 3D-разработчиков. Всё производство, публикация и обновления сосредоточены в Головном Центре.</p>
+        <div class="hub-wrap">
+          <img class="card-img" src="./assets/hub-and-spoke.jpg" alt="Модель Hub-and-Spoke Naceks Roblox Studio" />
+          <div class="grid-2" style="grid-template-columns:1fr; gap:16px;">
+            <div class="card">
+              <span class="role-badge" data-i18n="role_p_badge">Ваша роль — Партнёр в городе</span>
+              <h3 data-i18n="role_p_h3">Переговоры, клиенты и 50–60% прибыли</h3>
+              <ul class="list-clean">
+                <li data-i18n="rp_1">Презентация живых демо-миров ТРЦ, ЖК, брендам и школам</li>
+                <li data-i18n="rp_2">Подписание договора с клиентом и приём оплаты от заказчика</li>
+                <li data-i18n="rp_3">Заполнение 15-минутного брифа и согласование превью</li>
+                <li data-i18n="rp_4">Заработок на поддержке LiveOps (40 000 ₸/мес с каждого клиента)</li>
+              </ul>
+            </div>
+            <div class="card">
+              <span class="role-badge" style="color:var(--cyan)" data-i18n="role_h_badge">Роль Центра — Производственный Хаб</span>
+              <h3 data-i18n="role_h_h3">3D-сборка под ключ за 5–12 дней и SLA</h3>
+              <ul class="list-clean">
+                <li data-i18n="rh_1">Оценка сметы и сроков по вашему брифу за 24 часа</li>
+                <li data-i18n="rh_2">Полная 3D-разработка, озвучка, квесты и проверка качества</li>
+                <li data-i18n="rh_3">2 раунда правок включены в фиксированную оптовую цену</li>
+                <li data-i18n="rh_4">Регулярное обновление ивентов, баннеров и промокодов</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. 3 REVENUE STREAMS -->
+    <section id="formats" style="background: rgba(15, 23, 42, 0.45);">
+      <div class="container">
+        <span class="sec-tag" data-i18n="f_tag">Три источника дохода партнёра</span>
+        <h2 data-i18n="f_h2">От разовых крупных чеков до ежемесячной подписки</h2>
+        <p class="sec-lead" data-i18n="f_lead">Мы объединили быстрые B2B-продажи компаниям с повторяемым доходом от детского образования и ежемесячного сопровождения.</p>
+        <div class="grid-3">
+          <div class="card">
+            <img class="card-img" src="./assets/b2b-brand-world.jpg" alt="B2B 3D мир для ТРЦ и брендов" />
+            <span class="port-tag" data-i18n="f1_tag">Модель А • Флагман</span>
+            <h3 data-i18n="f1_h3">B2B-миры и 3D-копии локаций</h3>
+            <p data-i18n="f1_p">Квесты с QR-входом для ТРЦ, виртуальные дворы для застройщиков, бренд-активации для банков и ритейла.</p>
+            <ul class="list-clean">
+              <li data-i18n="f1_l1">Чек клиенту: 450 000 / 900 000 / 1 500 000 ₸</li>
+              <li data-i18n="f1_l2">Опт Центра: 180 000 / 360 000 / 550 000 ₸</li>
+              <li data-i18n="f1_l3">Валовая прибыль: от 270 000 до 950 000 ₸ со сделки</li>
+            </ul>
+          </div>
+          <div class="card">
+            <img class="card-img" src="./assets/edtech-atlas.jpg" alt="Образовательный 3D-мир Казахстана Атлас Времени" />
+            <span class="port-tag" style="color:var(--gold); background:rgba(245,158,11,0.12);" data-i18n="f2_tag">Модель Б • EdTech</span>
+            <h3 data-i18n="f2_h3">Детский EdTech «Атлас Времени»</h3>
+            <p data-i18n="f2_p">Запуск обучающих групп и турниров для частных школ и детских центров по 7 регионам Казахстана на RU / KK / EN.</p>
+            <ul class="list-clean">
+              <li data-i18n="f2_l1">Абонемент родителя: 30 000 ₸ / ученик / мес</li>
+              <li data-i18n="f2_l2">Лицензия Центра: 5 000 ₸ / ученик (мин. 120 000 ₸)</li>
+              <li data-i18n="f2_l3">Прибыль до налога при 40 учениках: 550 000 ₸/мес</li>
+            </ul>
+          </div>
+          <div class="card">
+            <img class="card-img" src="./assets/hero-world.jpg" alt="Ежемесячное сопровождение LiveOps" />
+            <span class="port-tag" style="color:var(--green); background:rgba(34,197,94,0.12);" data-i18n="f3_tag">Повторный доход</span>
+            <h3 data-i18n="f3_h3">Подписка LiveOps и промо-ивенты</h3>
+            <p data-i18n="f3_p">После запуска мира клиент остаётся на ежемесячном обновлении акций, призов, сезонных декораций и аналитике.</p>
+            <ul class="list-clean">
+              <li data-i18n="f3_l1">Тариф для клиента: 80 000 ₸ / мес</li>
+              <li data-i18n="f3_l2">Доля партнёра: 40 000 ₸ / мес (50%)</li>
+              <li data-i18n="f3_l3">10 клиентов на поддержке = +400 000 ₸/мес пассивно</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. LIVE PORTFOLIO -->
+    <section id="portfolio">
+      <div class="container">
+        <span class="sec-tag" data-i18n="p_tag">Живое портфолио 37_roblox</span>
+        <h2 data-i18n="p_h2">4 готовых 3D-мира, которые вы показываете клиенту с 1-го дня</h2>
+        <p class="sec-lead" data-i18n="p_lead">Никаких «рендеров на словах» — каждый мир уже опубликован и открывается на телефоне или компьютере по прямой ссылке.</p>
+        <div class="grid-4">
+          <div class="card">
+            <span class="port-tag">EdTech • RU / KK / EN</span>
+            <h3 data-i18n="p1_h3">Атлас Времени: 7 Регионов Казахстана</h3>
+            <p data-i18n="p1_p">Байтерек, Боровое, Алматы, Чарын, Туркестан, Бозжыра и Байконур + встроенная математика 3-го класса.</p>
+            <a class="port-link" href="https://www.roblox.com/games/91169429388511" target="_blank" rel="noopener" data-i18n="p_open">Открыть мир в Roblox →</a>
+          </div>
+          <div class="card">
+            <span class="port-tag">3D-города и ЖК</span>
+            <h3 data-i18n="p2_h3">Цифровая 3D-модель Астаны и Байтерека</h3>
+            <p data-i18n="p2_p">Точный квартал столицы 500×500 с переключением День / Закат / Ночь и подсветкой для презентации девелоперам.</p>
+            <a class="port-link" href="#apply" data-i18n="p_demo">Запросить демо-тур →</a>
+          </div>
+          <div class="card">
+            <span class="port-tag">Экшен • 15 волн</span>
+            <h3 data-i18n="p3_h3">Neon Blasters 1986: 15-Wave Co-op</h3>
+            <p data-i18n="p3_p">Динамичный кооперативный шутер без насилия с авторскими звуками, напарниками и таблицей лидеров.</p>
+            <a class="port-link" href="https://www.roblox.com/games/99556618725708" target="_blank" rel="noopener" data-i18n="p_open">Открыть мир в Roblox →</a>
+          </div>
+          <div class="card">
+            <span class="port-tag">Городок + Обучение</span>
+            <h3 data-i18n="p4_h3">Долина Разломов 1986</h3>
+            <p data-i18n="p4_p">Живой городок 500×500 с транспортом, 5 интерьерами и 600 обучающими задачами для школьников.</p>
+            <a class="port-link" href="https://www.roblox.com/games/93373650487208" target="_blank" rel="noopener" data-i18n="p_open">Открыть мир в Roblox →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. CALCULATOR -->
+    <section id="calc" style="background: rgba(15, 23, 42, 0.45);">
+      <div class="container">
+        <span class="sec-tag" data-i18n="c_tag">Калькулятор окупаемости (SSOT 2026)</span>
+        <h2 data-i18n="c_h2">Просчитайте вашу прибыль и срок окупаемости</h2>
+        <p class="sec-lead" data-i18n="c_lead">Расчёт учитывает постепенный разгон 1–2 месяца, оптовую цену Центра, маркетинг, поддержку LiveOps и налог ИП СНР 4% по НК РК 2026.</p>
+        <div class="calc-box">
+          <div class="pkg-tabs" id="pkgTabs">
+            <button class="pkg-tab" data-pkg="pilot">
+              <strong data-i18n="pkg1_t">Пилот (0 ₸)</strong>
+              <span data-i18n="pkg1_s">Зачётный депозит 200 000 ₸</span>
+            </button>
+            <button class="pkg-tab active" data-pkg="standard">
+              <strong data-i18n="pkg2_t">Стандарт (600 000 ₸)</strong>
+              <span data-i18n="pkg2_s">Условный эксклюзив на город</span>
+            </button>
+            <button class="pkg-tab" data-pkg="premium">
+              <strong data-i18n="pkg3_t">Премиум (1 500 000 ₸)</strong>
+              <span data-i18n="pkg3_s">B2B + EdTech + SLA 5 дней</span>
+            </button>
+          </div>
+          <div class="sliders">
+            <div>
+              <div class="slider-lbl"><span data-i18n="sl_b2b">B2B-проектов в месяц (чек 900 000 ₸):</span><strong id="b2bVal">2.5</strong></div>
+              <input id="b2bRange" type="range" min="0.5" max="6" step="0.5" value="2.5" />
+            </div>
+            <div>
+              <div class="slider-lbl"><span data-i18n="sl_ed">Учеников EdTech (30 000 ₸/мес):</span><strong id="edVal">0</strong></div>
+              <input id="edRange" type="range" min="0" max="100" step="5" value="0" />
+            </div>
+          </div>
+          <div class="calc-kpis">
+            <div class="ckpi"><div class="lbl" data-i18n="k1">Выручка в 12-м мес.</div><div class="val" id="revOut">—</div></div>
+            <div class="ckpi good"><div class="lbl" data-i18n="k2">Чистая прибыль / мес.</div><div class="val" id="netOut">—</div></div>
+            <div class="ckpi"><div class="lbl" data-i18n="k3">Окупаемость входа</div><div class="val" id="pbOut">—</div></div>
+            <div class="ckpi good"><div class="lbl" data-i18n="k4">Чистая прибыль за 12 мес.</div><div class="val" id="yrOut">—</div></div>
+          </div>
+          <div class="calc-note" id="regimeHint">Режим: ИП СНР 4% (до годового порога НДС 43 250 000 ₸).</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. PACKAGES -->
+    <section id="packages">
+      <div class="container">
+        <span class="sec-tag" data-i18n="pk_tag">3 формата входа</span>
+        <h2 data-i18n="pk_h2">Выберите оптимальный пакет для вашего города</h2>
+        <p class="sec-lead" data-i18n="pk_lead">Стартуем поэтапно: первые 2–3 сильных партнёра заходят на условия Пилота без паушального взноса, далее открываются коммерческие квоты городов.</p>
+        <div class="grid-3">
+          <div class="card pkg-card">
+            <span class="port-tag" data-i18n="pk1_tag">Первые 2–3 партнёра</span>
+            <h3 data-i18n="pk1_h3">Пакет «Пилот»</h3>
+            <div class="price-big">0 ₸</div>
+            <div class="price-sub" data-i18n="pk1_sub">+ 200 000 ₸ зачётный депозит на 1-й заказ</div>
+            <ul class="list-clean">
+              <li data-i18n="pk1_1">Оптовые цены Центра без наценки (от 180 000 ₸)</li>
+              <li data-i18n="pk1_2">КП, скрипты продаж RU/ҚАЗ и Кабинет Партнёра</li>
+              <li data-i18n="pk1_3">Срок сборки миров (SLA): 10 рабочих дней</li>
+              <li data-i18n="pk1_4">Прибыль за 12 мес. (1.5 сд./мес): 7 822 740 ₸</li>
+            </ul>
+            <a class="btn btn-ghost" style="margin-top:auto" href="https://wa.me/77010271177?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%B1%D1%80%D0%BE%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D1%82%D1%8C%20%D0%BF%D0%B0%D0%BA%D0%B5%D1%82%20%D0%9F%D0%98%D0%9B%D0%9E%D0%A2%20Naceks%20Roblox%20Studio" target="_blank" rel="noopener" data-i18n="pk_btn">Подать заявку в WhatsApp</a>
+          </div>
+          <div class="card pkg-card featured">
+            <span class="port-tag" data-i18n="pk2_tag">Хит продаж • Рекомендуем</span>
+            <h3 data-i18n="pk2_h3">Пакет «Стандарт: Город»</h3>
+            <div class="price-big">600 000 ₸</div>
+            <div class="price-sub" data-i18n="pk2_sub">Паушальный взнос • Окупаемость за 2 мес.</div>
+            <ul class="list-clean">
+              <li data-i18n="pk2_1">Условный эксклюзив на город при >= 3 заказах за 90 дн.</li>
+              <li data-i18n="pk2_2">Полный B2B-каталог (мини-квесты, ТРЦ, ЖК, бренды)</li>
+              <li data-i18n="pk2_3">Приоритетный SLA сборки: 8 рабочих дней</li>
+              <li data-i18n="pk2_4">Прибыль за 12 мес. (2.5 сд./мес): 13 677 900 ₸</li>
+            </ul>
+            <a class="btn btn-primary" style="margin-top:auto" href="https://wa.me/77010271177?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D0%BF%D0%B0%D0%BA%D0%B5%D1%82%20%D0%A1%D0%A2%D0%90%D0%9D%D0%94%D0%90%D0%A0%D0%A2%20Naceks%20Roblox%20Studio" target="_blank" rel="noopener" data-i18n="pk_btn">Подать заявку в WhatsApp</a>
+          </div>
+          <div class="card pkg-card">
+            <span class="port-tag" style="color:var(--gold); background:rgba(245,158,11,0.12);" data-i18n="pk3_tag">B2B + EdTech Максимум</span>
+            <h3 data-i18n="pk3_h3">Пакет «Премиум: Хаб»</h3>
+            <div class="price-big">1 500 000 ₸</div>
+            <div class="price-sub" data-i18n="pk3_sub">B2B + Школы/EdTech • Окупаемость 2 мес.</div>
+            <ul class="list-clean">
+              <li data-i18n="pk3_1">Эксклюзив на город/область при >= 5 заказах за 90 дн.</li>
+              <li data-i18n="pk3_2">Лицензия на детский EdTech-поток «Атлас Времени»</li>
+              <li data-i18n="pk3_3">Ускоренный VIP SLA сборки: 5 рабочих дней</li>
+              <li data-i18n="pk3_4">Прибыль за 12 мес. (B2B + 40 уч.): 25 029 960 ₸</li>
+            </ul>
+            <a class="btn btn-ghost" style="margin-top:auto" href="https://wa.me/77010271177?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D0%BF%D0%B0%D0%BA%D0%B5%D1%82%20%D0%9F%D0%A0%D0%95%D0%9C%D0%98%D0%A3%D0%9C%20Naceks%20Roblox%20Studio" target="_blank" rel="noopener" data-i18n="pk_btn">Подать заявку в WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. GUARANTEES & LEGAL -->
+    <section id="guarantees" style="background: rgba(15, 23, 42, 0.45);">
+      <div class="container">
+        <span class="sec-tag" data-i18n="g_tag">Юридическая и операционная надёжность</span>
+        <h2 data-i18n="g_h2">Защита вашей маржи и прозрачность по законам РК 2026</h2>
+        <div class="grid-3">
+          <div class="card">
+            <h3 data-i18n="g1_h3">Защита от демпинга</h3>
+            <p data-i18n="g1_p">Единый ценовой коридор по всей сети не даёт другим партнёрам сбивать чеки ниже 400 000 / 800 000 ₸, сохраняя вашу маржу 50–60%.</p>
+          </div>
+          <div class="card">
+            <h3 data-i18n="g2_h3">Чистая налоговая схема РК 2026</h3>
+            <p data-i18n="g2_p">До 43 250 000 ₸/год вы работаете как ИП СНР 3–4% без НДС. Для крупных корпоративных контрактов и выхода в СНГ предусмотрен плавный переход на ТОО ОУР.</p>
+          </div>
+          <div class="card">
+            <h3 data-i18n="g3_h3">Умный запуск за 5 дней</h3>
+            <p data-i18n="g3_p">Вместе с доступом вы получаете Кабинет Партнёра с ИИ-наставником 24/7, скрипты на RU/ҚАЗ, бриф-листы и план первых 30 встреч в вашем городе.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. FAQ -->
+    <section id="faq">
+      <div class="container">
+        <span class="sec-tag">FAQ</span>
+        <h2 data-i18n="faq_h2">Частые вопросы будущих партнёров</h2>
+        <div class="faq-grid">
+          <details class="faq-item"><summary data-i18n="q1">Нужны ли мне свои программисты или опыт в Roblox?</summary><p data-i18n="a1">Нет. Вся разработка, графика, звук и публикация миров выполняются силами Головного Центра за 5–12 рабочих дней. Ваша задача — переговоры и продажи.</p></details>
+          <details class="faq-item"><summary data-i18n="q2">Почему вы не строите франшизу на доходе от бесплатных B2C-игр?</summary><p data-i18n="a2">Мы открыто показываем факты: публичные B2C-игры — это технологическая витрина портфолио, а реальные деньги с 1-го месяца партнёр зарабатывает на твёрдых B2B-заказах и школьном EdTech.</p></details>
+          <details class="faq-item"><summary data-i18n="q3">Как быстро окупится паушальный взнос 600 000 ₸?</summary><p data-i18n="a3">Валовая маржа с одного стандартного B2B-проекта за 900 000 ₸ составляет 540 000 ₸. Две сделки полностью окупают вход уже на 2-й месяц работы.</p></details>
+          <details class="faq-item"><summary data-i18n="q4">Могу ли я закрепить свой город эксклюзивно?</summary><p data-i18n="a4">Да. В пакете «Стандарт» условный эксклюзив действует при выполнении плана минимум 3 оплаченных проекта за 90 дней (для «Премиума» — 5 проектов).</p></details>
+          <details class="faq-item"><summary data-i18n="q5">Сколько сделок нужно, чтобы не уйти в минус?</summary><p data-i18n="a5">Точка безубыточности партнёра — 0.35 стандартного проекта в месяц (примерно 1 заказ за 3 месяца).</p></details>
+          <details class="faq-item"><summary data-i18n="q6">Можно ли продавать в Узбекистан, Кыргызстан и РФ?</summary><p data-i18n="a6">Да, предусмотрена Волна 2 СНГ через экспортные B2B-договоры с учётом валютного и налогового режима (0% НДС при экспорте IT/дизайн-услуг из РК).</p></details>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. APPLY & NOTEBOOKLM ACCESS -->
+    <section id="apply">
+      <div class="container">
+        <div class="lead-box">
+          <div>
+            <span class="sec-tag" data-i18n="ap_tag">Шаг к запуску в вашем городе</span>
+            <h2 data-i18n="ap_h2">Забронируйте слот в своём городе или изучите Кабинет Партнёра</h2>
+            <p style="color:#cbd5e1; margin: 12px 0 20px;" data-i18n="ap_p">Заполните форму — заявка сразу откроется в WhatsApp с вашим городом и выбранным пакетом. На созвоне за 15 минут разберём квоту и план первых сделок.</p>
+            <div style="display:flex; flex-wrap:wrap; gap:10px;">
+              <a class="btn btn-ghost" href="https://notebooklm.google.com/notebook/a4b2ec22-b108-4843-bd8c-954087bb7678" target="_blank" rel="noopener" data-i18n="ap_nlm_p">Открыть Кабинет Партнёра (ИИ-гид)</a>
+              <a class="btn btn-ghost" href="https://notebooklm.google.com/notebook/751689af-c6fe-4273-bdb9-906df314b7ac" target="_blank" rel="noopener" data-i18n="ap_nlm_i">Инвесторам (Data Room)</a>
+            </div>
+          </div>
+          <form class="form-grid" id="leadForm">
+            <input type="text" id="fName" placeholder="Ваше имя" required data-i18n-ph="ph_name" />
+            <input type="text" id="fCity" placeholder="Ваш город (например: Алматы, Астана)" required data-i18n-ph="ph_city" />
+            <select id="fPkg">
+              <option value="Пилот (0 ₸ + депозит 200 000 ₸)">Пакет: Пилот (0 ₸ + депозит 200 000 ₸)</option>
+              <option value="Стандарт (600 000 ₸)" selected>Пакет: Стандарт (600 000 ₸)</option>
+              <option value="Премиум (1 500 000 ₸)">Пакет: Премиум (1 500 000 ₸)</option>
+            </select>
+            <button type="submit" class="btn btn-primary" data-i18n="ap_submit">Отправить заявку в WhatsApp (+7 701 027 11 77)</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container foot-row">
+      <span>© 2026 Naceks Roblox Studio — <span data-i18n="ft_note">Франшиза брендированных 3D-миров и детского EdTech (РК и СНГ)</span></span>
+      <div style="display:flex; gap:16px;">
+        <a href="https://wa.me/77010271177" target="_blank" rel="noopener">WhatsApp: +7 701 027 11 77</a>
+        <a href="https://notebooklm.google.com/notebook/751689af-c6fe-4273-bdb9-906df314b7ac" target="_blank" rel="noopener" data-i18n="nav_investor">Инвесторам</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const SSOT = {
+      b2bPrice: 900000, b2bHq: 360000, b2bMkt: 70000,
+      liveOpsPrice: 80000, liveOpsHq: 40000,
+      edPrice: 30000, edHq: 5000, edOpex: 11250,
+      fixedOpex: 80000, ipTaxRate: 0.04, vatThreshold: 43250000,
+      packages: {
+        pilot:    { lump: 0,       dep: 200000, mkt: 100000, defB2b: 1.5, defEd: 0 },
+        standard: { lump: 600000,  dep: 0,      mkt: 150000, defB2b: 2.5, defEd: 0 },
+        premium:  { lump: 1500000, dep: 0,      mkt: 250000, defB2b: 3.5, defEd: 40 }
+      }
+    };
+    let currentPkg = 'standard';
+    let currentLang = 'ru';
+
+    const I18N = {
+      ru: {
+        nav_model: "Модель", nav_formats: "Форматы", nav_portfolio: "Портфолио", nav_calc: "Калькулятор", nav_packages: "Тарифы", nav_faq: "FAQ", nav_investor: "Инвесторам", nav_cta: "Запуск",
+        hero_tag: "Франшиза 3D-миров Roblox • Казахстан и СНГ",
+        hero_h1: "Откройте студию <span>брендированных 3D-миров</span> и детского EdTech за 5 дней",
+        hero_p: "Вы продаёте интерактивные 3D-локации для ТРЦ, ЖК, брендов и школ в своём городе — наш Головной Центр собирает, тестирует и публикует готовый мир под ключ за 5–12 дней. Без найма программистов и 3D-дизайнеров.",
+        hero_btn_1: "Запросить пилот и расчёт", hero_btn_2: "Рассчитать прибыль", hero_btn_inv: "Инвесторам (Data Room)",
+        stat_1: "Валовая маржа партнёра с каждой B2B-сделки", stat_2_val: "2 мес.", stat_2: "Расчётная окупаемость пакетов Стандарт и Премиум", stat_3_val: "5–12 дн.", stat_3: "Договорной срок сборки мира в Центральной студии",
+        m_tag: "Архитектура Hub-and-Spoke", m_h2: "Чёткое разделение ролей: вы строите бизнес, Центр строит миры", m_lead: "Вам не нужно разбираться в коде или содержать штат 3D-разработчиков. Всё производство, публикация и обновления сосредоточены в Головном Центре.",
+        role_p_badge: "Ваша роль — Партнёр в городе", role_p_h3: "Переговоры, клиенты и 50–60% прибыли",
+        rp_1: "Презентация живых демо-миров ТРЦ, ЖК, брендам и школам", rp_2: "Подписание договора с клиентом и приём оплаты от заказчика", rp_3: "Заполнение 15-минутного брифа и согласование превью", rp_4: "Заработок на поддержке LiveOps (40 000 ₸/мес с каждого клиента)",
+        role_h_badge: "Роль Центра — Производственный Хаб", role_h_h3: "3D-сборка под ключ за 5–12 дней и SLA",
+        rh_1: "Оценка сметы и сроков по вашему брифу за 24 часа", rh_2: "Полная 3D-разработка, озвучка, квесты и проверка качества", rh_3: "2 раунда правок включены в фиксированную оптовую цену", rh_4: "Регулярное обновление ивентов, баннеров и промокодов",
+        f_tag: "Три источника дохода партнёра", f_h2: "От разовых крупных чеков до ежемесячной подписки", f_lead: "Мы объединили быстрые B2B-продажи компаниям с повторяемым доходом от детского образования и ежемесячного сопровождения.",
+        f1_tag: "Модель А • Флагман", f1_h3: "B2B-миры и 3D-копии локаций", f1_p: "Квесты с QR-входом для ТРЦ, виртуальные дворы для застройщиков, бренд-активации для банков и ритейла.", f1_l1: "Чек клиенту: 450 000 / 900 000 / 1 500 000 ₸", f1_l2: "Опт Центра: 180 000 / 360 000 / 550 000 ₸", f1_l3: "Валовая прибыль: от 270 000 до 950 000 ₸ со сделки",
+        f2_tag: "Модель Б • EdTech", f2_h3: "Детский EdTech «Атлас Времени»", f2_p: "Запуск обучающих групп и турниров для частных школ и детских центров по 7 регионам Казахстана на RU / KK / EN.", f2_l1: "Абонемент родителя: 30 000 ₸ / ученик / мес", f2_l2: "Лицензия Центра: 5 000 ₸ / ученик (мин. 120 000 ₸)", f2_l3: "Прибыль до налога при 40 учениках: 550 000 ₸/мес",
+        f3_tag: "Повторный доход", f3_h3: "Подписка LiveOps и промо-ивенты", f3_p: "После запуска мира клиент остаётся на ежемесячном обновлении акций, призов, сезонных декораций и аналитике.", f3_l1: "Тариф для клиента: 80 000 ₸ / мес", f3_l2: "Доля партнёра: 40 000 ₸ / мес (50%)", f3_l3: "10 клиентов на поддержке = +400 000 ₸/мес пассивно",
+        p_tag: "Живое портфолио 37_roblox", p_h2: "4 готовых 3D-мира, которые вы показываете клиенту с 1-го дня", p_lead: "Никаких «рендеров на словах» — каждый мир уже опубликован и открывается на телефоне или компьютере по прямой ссылке.",
+        p1_h3: "Атлас Времени: 7 Регионов Казахстана", p1_p: "Байтерек, Боровое, Алматы, Чарын, Туркестан, Бозжыра и Байконур + встроенная математика 3-го класса.",
+        p2_h3: "Цифровая 3D-модель Астаны и Байтерека", p2_p: "Точный квартал столицы 500×500 с переключением День / Закат / Ночь и подсветкой для презентации девелоперам.",
+        p3_h3: "Neon Blasters 1986: 15-Wave Co-op", p3_p: "Динамичный кооперативный шутер без насилия с авторскими звуками, напарниками и таблицей лидеров.",
+        p4_h3: "Долина Разломов 1986", p4_p: "Живой городок 500×500 с транспортом, 5 интерьерами и 600 обучающими задачами для школьников.",
+        p_open: "Открыть мир в Roblox →", p_demo: "Запросить демо-тур →",
+        c_tag: "Калькулятор окупаемости (SSOT 2026)", c_h2: "Просчитайте вашу прибыль и срок окупаемости", c_lead: "Расчёт учитывает постепенный разгон 1–2 месяца, оптовую цену Центра, маркетинг, поддержку LiveOps и налог ИП СНР 4% по НК РК 2026.",
+        pkg1_t: "Пилот (0 ₸)", pkg1_s: "Зачётный депозит 200 000 ₸", pkg2_t: "Стандарт (600 000 ₸)", pkg2_s: "Условный эксклюзив на город", pkg3_t: "Премиум (1 500 000 ₸)", pkg3_s: "B2B + EdTech + SLA 5 дней",
+        sl_b2b: "B2B-проектов в месяц (чек 900 000 ₸):", sl_ed: "Учеников EdTech (30 000 ₸/мес):",
+        k1: "Выручка в 12-м мес.", k2: "Чистая прибыль / мес.", k3: "Окупаемость входа", k4: "Чистая прибыль за 12 мес.",
+        pk_tag: "3 формата входа", pk_h2: "Выберите оптимальный пакет для вашего города", pk_lead: "Стартуем поэтапно: первые 2–3 сильных партнёра заходят на условия Пилота без паушального взноса, далее открываются коммерческие квоты городов.",
+        pk1_tag: "Первые 2–3 партнёра", pk1_h3: "Пакет «Пилот»", pk1_sub: "+ 200 000 ₸ зачётный депозит на 1-й заказ", pk1_1: "Оптовые цены Центра без наценки (от 180 000 ₸)", pk1_2: "КП, скрипты продаж RU/ҚАЗ и Кабинет Партнёра", pk1_3: "Срок сборки миров (SLA): 10 рабочих дней", pk1_4: "Прибыль за 12 мес. (1.5 сд./мес): 7 822 740 ₸",
+        pk2_tag: "Хит продаж • Рекомендуем", pk2_h3: "Пакет «Стандарт: Город»", pk2_sub: "Паушальный взнос • Окупаемость за 2 мес.", pk2_1: "Условный эксклюзив на город при >= 3 заказах за 90 дн.", pk2_2: "Полный B2B-каталог (мини-квесты, ТРЦ, ЖК, бренды)", pk2_3: "Приоритетный SLA сборки: 8 рабочих дней", pk2_4: "Прибыль за 12 мес. (2.5 сд./мес): 13 677 900 ₸",
+        pk3_tag: "B2B + EdTech Максимум", pk3_h3: "Пакет «Премиум: Хаб»", pk3_sub: "B2B + Школы/EdTech • Окупаемость 2 мес.", pk3_1: "Эксклюзив на город/область при >= 5 заказах за 90 дн.", pk3_2: "Лицензия на детский EdTech-поток «Атлас Времени»", pk3_3: "Ускоренный VIP SLA сборки: 5 рабочих дней", pk3_4: "Прибыль за 12 мес. (B2B + 40 уч.): 25 029 960 ₸",
+        pk_btn: "Подать заявку в WhatsApp",
+        g_tag: "Юридическая и операционная надёжность", g_h2: "Защита вашей маржи и прозрачность по законам РК 2026",
+        g1_h3: "Защита от демпинга", g1_p: "Единый ценовой коридор по всей сети не даёт другим партнёрам сбивать чеки ниже 400 000 / 800 000 ₸, сохраняя вашу маржу 50–60%.",
+        g2_h3: "Чистая налоговая схема РК 2026", g2_p: "До 43 250 000 ₸/год вы работаете как ИП СНР 3–4% без НДС. Для крупных корпоративных контрактов и выхода в СНГ предусмотрен плавный переход на ТОО ОУР.",
+        g3_h3: "Умный запуск за 5 дней", g3_p: "Вместе с доступом вы получаете Кабинет Партнёра с ИИ-наставником 24/7, скрипты на RU/ҚАЗ, бриф-листы и план первых 30 встреч в вашем городе.",
+        faq_h2: "Частые вопросы будущих партнёров",
+        q1: "Нужны ли мне свои программисты или опыт в Roblox?", a1: "Нет. Вся разработка, графика, звук и публикация миров выполняются силами Головного Центра за 5–12 рабочих дней. Ваша задача — переговоры и продажи.",
+        q2: "Почему вы не строите франшизу на доходе от бесплатных B2C-игр?", a2: "Мы открыто показываем факты: публичные B2C-игры — это технологическая витрина портфолио, а реальные деньги с 1-го месяца партнёр зарабатывает на твёрдых B2B-заказах и школьном EdTech.",
+        q3: "Как быстро окупится паушальный взнос 600 000 ₸?", a3: "Валовая маржа с одного стандартного B2B-проекта за 900 000 ₸ составляет 540 000 ₸. Две сделки полностью окупают вход уже на 2-й месяц работы.",
+        q4: "Могу ли я закрепить свой город эксклюзивно?", a4: "Да. В пакете «Стандарт» условный эксклюзив действует при выполнении плана минимум 3 оплаченных проекта за 90 дней (для «Премиума» — 5 проектов).",
+        q5: "Сколько сделок нужно, чтобы не уйти в минус?", a5: "Точка безубыточности партнёра — 0.35 стандартного проекта в месяц (примерно 1 заказ за 3 месяца).",
+        q6: "Можно ли продавать в Узбекистан, Кыргызстан и РФ?", a6: "Да, предусмотрена Волна 2 СНГ через экспортные B2B-договоры с учётом валютного и налогового режима (0% НДС при экспорте IT/дизайн-услуг из РК).",
+        ap_tag: "Шаг к запуску в вашем городе", ap_h2: "Забронируйте слот в своём городе или изучите Кабинет Партнёра", ap_p: "Заполните форму — заявка сразу откроется в WhatsApp с вашим городом и выбранным пакетом. На созвоне за 15 минут разберём квоту и план первых сделок.",
+        ap_nlm_p: "Открыть Кабинет Партнёра (ИИ-гид)", ap_nlm_i: "Инвесторам (Data Room)", ap_submit: "Отправить заявку в WhatsApp (+7 701 027 11 77)",
+        ph_name: "Ваше имя", ph_city: "Ваш город (например: Алматы, Астана)",
+        ft_note: "Франшиза брендированных 3D-миров и детского EdTech (РК и СНГ)"
+      },
+      kz: {
+        nav_model: "Модель", nav_formats: "Форматтар", nav_portfolio: "Портфолио", nav_calc: "Калькулятор", nav_packages: "Тарифтер", nav_faq: "FAQ", nav_investor: "Инвесторларға", nav_cta: "Іске қосу",
+        hero_tag: "Roblox 3D-әлемдер франшизасы • Қазақстан және ТМД",
+        hero_h1: "Өз қалаңызда <span>брендтелген 3D-әлемдер</span> мен балалар EdTech студиясын 5 күнде ашыңыз",
+        hero_p: "Сіз СОО, ТҮК, брендтер мен мектептерге интерактивті 3D-локациялар сатасыз — біздің Бас Орталық 5–12 күнде дайын әлемді толық жинап, жариялап береді. Штатқа бағдарламашы мен 3D-дизайнер алудың қажеті жоқ.",
+        hero_btn_1: "Пилот пен есепті алу", hero_btn_2: "Табысты есептеу", hero_btn_inv: "Инвесторларға (Data Room)",
+        stat_1: "Әр B2B-мәміледен серіктестің жалпы маржасы", stat_2_val: "2 ай", stat_2: "Стандарт және Премиум пакеттерінің өтелу мерзімі", stat_3_val: "5–12 күн", stat_3: "Бас Орталықта 3D-әлемді жинау SLA мерзімі",
+        m_tag: "Hub-and-Spoke архитектурасы", m_h2: "Рөлдердің нақты бөлінуі: сіз сатасыз, Орталық әлем құрастырады", m_lead: "Код жазудың немесе 3D-мамандар ұстаудың қажеті жоқ. Барлық өндіріс, жариялау және жаңарту Бас Орталық тарапынан жасалады.",
+        role_p_badge: "Сіздің рөліңіз — Қаладағы серіктес", role_p_h3: "Келіссөздер, клиенттер және 50–60% табыс",
+        rp_1: "СОО, ТҮК, брендтер мен мектептерге дайын демо-әлемдерді көрсету", rp_2: "Клиентпен шарт жасасу және төлем қабылдау", rp_3: "15 минуттық бриф толтыру және превью бекіту", rp_4: "LiveOps қолдауынан тұрақты табыс (әр клиенттен 40 000 ₸/ай)",
+        role_h_badge: "Орталық рөлі — Өндірістік Хаб", role_h_h3: "5–12 күнде кілтке тапсырылатын 3D-жоба",
+        rh_1: "Бриф бойынша 24 сағатта смета мен мерзімді есептеу", rh_2: "Толық 3D-құрастыру, дыбыстау, квесттер және сапа бақылауы", rh_3: "Бекітілген көтерме бағаға 2 түзету раунды кіреді", rh_4: "Ай сайын акциялар, баннерлер мен промокодтарды жаңарту",
+        f_tag: "Серіктестің үш табыс көзі", f_h2: "Ірі B2B-чектерден ай сайынғы жазылымға дейін", f_lead: "Біз бизнеске жылдам B2B-сатылымдарды балалар білімі мен ай сайынғы қолдаудан түсетін тұрақты табыспен біріктірдік.",
+        f1_tag: "А моделі • Флагман", f1_h3: "B2B-әлемдер және 3D-локациялар", f1_p: "СОО үшін QR-квесттер, құрылыс компанияларына арналған 3D-аулалар, банктер мен ритейлге арналған ойын активациялары.", f1_l1: "Клиент чегі: 450 000 / 900 000 / 1 500 000 ₸", f1_l2: "Орталық көтерме бағасы: 180 000 / 360 000 / 550 000 ₸", f1_l3: "Жалпы пайда: бір мәміледен 270 000 – 950 000 ₸",
+        f2_tag: "Б моделі • EdTech", f2_h3: "Балалар EdTech «Уақыт Атласы»", f2_p: "Қазақстанның 7 өңірі бойынша жеке мектептер мен балалар орталықтарында оқыту топтары мен турнирлер өткізу (ҚАЗ/РУ/EN).", f2_l1: "Ата-ана абонементі: 30 000 ₸ / оқушы / ай", f2_l2: "Орталық лицензиясы: 5 000 ₸ / оқушы (кемі 120 000 ₸)", f2_l3: "40 оқушыда салыққа дейінгі пайда: 550 000 ₸/ай",
+        f3_tag: "Тұрақты табыс", f3_h3: "LiveOps жазылымы және промо-ивенттер", f3_p: "Іске қосылған соң клиент ай сайын жаңа акциялар, сыйлықтар мен статистика жаңартуына жазылады.", f3_l1: "Клиент тарифі: 80 000 ₸ / ай", f3_l2: "Серіктес үлесі: 40 000 ₸ / ай (50%)", f3_l3: "Қолдаудағы 10 клиент = айына +400 000 ₸ пассивті табыс",
+        p_tag: "Тірі портфолио 37_roblox", p_h2: "1-күннен бастап клиентке көрсететін 4 дайын 3D-әлем", p_lead: "Ешқандай құрғақ уәде жоқ — әр әлем Roblox-та жарияланған және телефоннан тікелей сілтеме арқылы ашылады.",
+        p1_h3: "Уақыт Атласы: Қазақстанның 7 өңірі", p1_p: "Бәйтерек, Бурабай, Алматы, Шарын, Түркістан, Бозжыра және Байқоңыр + 3-сынып математикасы (ҚАЗ/РУ/EN).",
+        p2_h3: "Астана мен Бәйтеректің 3D-моделі", p2_p: "Құрылыс компаниялары мен СОО-ға арналған Күн/Кеш/Түн режимді 500×500 астана орталығы.",
+        p3_h3: "Neon Blasters 1986: 15-Wave Co-op", p3_p: "Зорлық-зомбылықсыз, авторлық дыбыстары мен командалық ойыны бар заманауи кооп-шутер.",
+        p4_h3: "Долина Разломов 1986", p4_p: "Көлік, 5 интерьер және оқушыларға арналған 600 оқу тапсырмасы бар 500×500 қалашық.",
+        p_open: "Roblox-та ашу →", p_demo: "Демо-тур сұрату →",
+        c_tag: "Өтелу калькуляторы (SSOT 2026)", c_h2: "Табысыңызды және өтелу мерзімін есептеңіз", c_lead: "Есептеу 1–2 айлық бастапқы өсімді, Орталықтың көтерме бағасын, маркетингті, LiveOps-ты және ҚР СК 2026 ЖК 4% салығын ескереді.",
+        pkg1_t: "Пилот (0 ₸)", pkg1_s: "1-тапсырысқа есептелетін 200 000 ₸ депозит", pkg2_t: "Стандарт (600 000 ₸)", pkg2_s: "Қалаға шартты эксклюзив", pkg3_t: "Премиум (1 500 000 ₸)", pkg3_s: "B2B + EdTech + 5 күн SLA",
+        sl_b2b: "Айына B2B-жоба саны (чек 900 000 ₸):", sl_ed: "EdTech оқушы саны (30 000 ₸/ай):",
+        k1: "12-айдағы түсім", k2: "Таза пайда / ай", k3: "Кірудің өтелуі", k4: "12 айдағы таза пайда",
+        pk_tag: "Кірудің 3 форматы", pk_h2: "Қалаңызға сай тиімді пакетті таңдаңыз", pk_lead: "Кезең-кезеңімен бастаймыз: алғашқы 2–3 мықты серіктес паушалдық жарнасыз Пилотпен кіреді, әрі қарай қалалар бойынша коммерциялық квота ашылады.",
+        pk1_tag: "Алғашқы 2–3 серіктес", pk1_h3: "«Пилот» пакеті", pk1_sub: "+ 200 000 ₸ алғашқы тапсырысқа есептелетін депозит", pk1_1: "Орталықтың үстемесіз көтерме бағасы (180 000 ₸-ден)", pk1_2: "КП, ҚАЗ/РУ сату скрипттері және Серіктес кабинеті", pk1_3: "Құрастыру мерзімі (SLA): 10 жұмыс күні", pk1_4: "12 айдағы таза пайда (1.5 жоба/ай): 7 822 740 ₸",
+        pk2_tag: "Ең танымал • Ұсынылады", pk2_h3: "«Стандарт: Қала» пакеті", pk2_sub: "Паушалдық жарна • Өтелуі 2 ай", pk2_1: "90 күнде >= 3 жоба жасаса қалаға шартты эксклюзив", pk2_2: "Толық B2B-каталог (квест, СОО, ТҮК, брендтер)", pk2_3: "Басым SLA мерзімі: 8 жұмыс күні", pk2_4: "12 айдағы таза пайда (2.5 жоба/ай): 13 677 900 ₸",
+        pk3_tag: "B2B + EdTech Максимум", pk3_h3: "«Премиум: Хаб» пакеті", pk3_sub: "B2B + Мектеп/EdTech • Өтелуі 2 ай", pk3_1: "90 күнде >= 5 жобада қала/облыс эксклюзиві", pk3_2: "«Уақыт Атласы» балалар EdTech бағытына лицензия", pk3_3: "Жедел VIP SLA мерзімі: 5 жұмыс күні", pk3_4: "12 айдағы таза пайда (B2B + 40 оқушы): 25 029 960 ₸",
+        pk_btn: "WhatsApp-қа өтінім жіберу",
+        g_tag: "Құқықтық және операциялық сенімділік", g_h2: "ҚР 2026 заңнамасы бойынша маржаңызды қорғау",
+        g1_h3: "Демпингтен қорғау", g1_p: "Желі бойынша бірыңғай ең төменгі баға дәлізі (400 000 / 800 000 ₸) сіздің 50–60% маржаңызды бәсекелестерден қорғайды.",
+        g2_h3: "ҚР 2026 таза салық схемасы", g2_p: "Жылына 43 250 000 ₸ дейін ҚҚС-сыз ЖК ОАР 3–4% режимінде жұмыс істейсіз. Ірі B2B мен ТМД үшін ЖШС ОУР-ға көшу қарастырылған.",
+        g3_h3: "5 күнде жылдам іске қосу", g3_p: "Серіктес кабинеті (24/7 ЖИ-тәлімгер), ҚАЗ/РУ скрипттер, бриф-анкеталар және қалаңыздағы алғашқы 30 кездесу жоспары беріледі.",
+        faq_h2: "Болашақ серіктестердің жиі қоятын сұрақтары",
+        q1: "Маған өз бағдарламашыларым немесе Roblox тәжірибесі керек пе?", a1: "Жоқ. Барлық 3D-құрастыру, графика, дыбыс және жариялауды Бас Орталық 5–12 жұмыс күнінде жасайды. Сіздің міндетіңіз — келіссөз және сату.",
+        q2: "Неліктен тегін B2C-ойындар табысына сүйенбейсіздер?", a2: "Біз шындықты ашық айтамыз: B2C-ойындар — портфолио витринасы, ал нақты табыс 1-айдан бастап B2B-тапсырыстар мен мектептік EdTech-тен түседі.",
+        q3: "600 000 ₸ паушалдық жарна қанша уақытта өтеледі?", a3: "900 000 ₸ тұратын бір стандартты B2B-жобадан жалпы маржа 540 000 ₸. 2 мәміле кіру шығынын 2-айда толық өтейді.",
+        q4: "Өз қаламды эксклюзивті бекіте аламын ба?", a4: "Иә. «Стандарт» пакетінде 90 күнде кемі 3 төленген жоба жасалғанда қалаға шартты эксклюзив беріледі («Премиум» — 5 жоба).",
+        q5: "Шығынға кетпеу үшін айына кемі неше мәміле керек?", a5: "Серіктестің залалсыздық нүктесі — айына небәрі 0.35 стандартты жоба (шамамен 3 айда 1 тапсырыс).",
+        q6: "Өзбекстан, Қырғызстан және РФ нарығына сатуға бола ма?", a6: "Иә, 2-толқын ретінде ТМД елдеріне экспорттық B2B-келісімшарттар арқылы шығу қарастырылған.",
+        ap_tag: "Қалаңызда іске қосу қадамы", ap_h2: "Қалаңыздан орын брондаңыз немесе Серіктес Кабинетін ашыңыз", ap_p: "Форманы толтырыңыз — өтінім қалаңызбен және пакетіңізбен бірден WhatsApp-та ашылады. 15 минуттық қоңырауда квота мен алғашқы қадамдарды талқылаймыз.",
+        ap_nlm_p: "Серіктес Кабинетін ашу (ЖИ-гид)", ap_nlm_i: "Инвесторларға (Data Room)", ap_submit: "WhatsApp-қа өтінім жіберу (+7 701 027 11 77)",
+        ph_name: "Есіміңіз", ph_city: "Қалаңыз (мысалы: Алматы, Астана)",
+        ft_note: "Брендтелген 3D-әлемдер мен балалар EdTech франшизасы (ҚР және ТМД)"
+      }
+    };
+
+    const fmt = n => Math.round(n).toLocaleString('ru-RU') + ' ₸';
+
+    function recalc() {
+      const deals = parseFloat(document.getElementById('b2bRange').value);
+      const students = parseInt(document.getElementById('edRange').value, 10);
+      document.getElementById('b2bVal').textContent = deals.toFixed(1);
+      document.getElementById('edVal').textContent = students;
+
+      const p = SSOT.packages[currentPkg];
+      let cum = -(p.lump + p.dep + p.mkt);
+      let payback = null;
+      let totalNet = 0, totalRev = 0, activeLiveOps = 0;
+
+      for (let m = 1; m <= 12; m++) {
+        const ramp = m === 1 ? 0.4 : (m === 2 ? 0.7 : 1.0);
+        const edRamp = m === 1 ? 0.3 : (m === 2 ? 0.65 : 1.0);
+        const mDeals = Math.round(deals * ramp * 100) / 100;
+        const mStudents = Math.round(students * edRamp);
+        const rev = mDeals * SSOT.b2bPrice + activeLiveOps * SSOT.liveOpsPrice + mStudents * SSOT.edPrice;
+        const hq = mDeals * SSOT.b2bHq + activeLiveOps * SSOT.liveOpsHq + mStudents * SSOT.edHq;
+        const opex = mDeals * SSOT.b2bMkt + mStudents * SSOT.edOpex + SSOT.fixedOpex;
+        const net = rev - hq - opex - rev * SSOT.ipTaxRate;
+        const depCredit = (m === 1 && p.dep > 0) ? p.dep : 0;
+
+        cum += net + depCredit;
+        if (payback === null && cum >= 0) payback = m;
+        totalNet += net;
+        totalRev += rev;
+        activeLiveOps += mDeals * 0.5;
+        if (m === 12) {
+          document.getElementById('revOut').textContent = fmt(rev);
+          document.getElementById('netOut').textContent = fmt(net);
+        }
+      }
+      const moUnit = currentLang === 'kz' ? ' ай' : ' мес.';
+      document.getElementById('pbOut').textContent = payback ? (payback + moUnit) : ('> 12' + moUnit);
+      document.getElementById('yrOut').textContent = fmt(totalNet);
+      const hintEl = document.getElementById('regimeHint');
+      if (totalRev > SSOT.vatThreshold) {
+        hintEl.textContent = currentLang === 'kz'
+          ? 'Назар аударыңыз: жылдық айналым > 43 250 000 ₸ — ЖШС ОУР (ҚҚС 16%) режиміне жоспарлы көшу.'
+          : 'Внимание: годовой оборот > 43 250 000 ₸ — плановый переход на ТОО ОУР (НДС 16%).';
+      } else {
+        hintEl.textContent = currentLang === 'kz'
+          ? 'Режим: ЖК ОАР 4% (ҚҚС шегі 43 250 000 ₸ дейін).'
+          : 'Режим: ИП СНР 4% (до годового порога НДС 43 250 000 ₸).';
+      }
+    }
+
+    function setLang(lang) {
+      currentLang = lang;
+      document.documentElement.lang = lang === 'kz' ? 'kk' : 'ru';
+      document.querySelectorAll('.lang-btn').forEach(b => b.classList.toggle('active', b.dataset.lang === lang));
+      const dict = I18N[lang];
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (dict[key] !== undefined) el.innerHTML = dict[key];
+      });
+      document.querySelectorAll('[data-i18n-ph]').forEach(el => {
+        const key = el.getAttribute('data-i18n-ph');
+        if (dict[key] !== undefined) el.placeholder = dict[key];
+      });
+      recalc();
+    }
+
+    document.querySelectorAll('.lang-btn').forEach(b => b.addEventListener('click', () => setLang(b.dataset.lang)));
+    document.querySelectorAll('.pkg-tab').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.pkg-tab').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        currentPkg = btn.dataset.pkg;
+        const p = SSOT.packages[currentPkg];
+        document.getElementById('b2bRange').value = p.defB2b;
+        document.getElementById('edRange').value = p.defEd;
+        recalc();
+      });
+    });
+    document.getElementById('b2bRange').addEventListener('input', recalc);
+    document.getElementById('edRange').addEventListener('input', recalc);
+
+    document.getElementById('leadForm').addEventListener('submit', e => {
+      e.preventDefault();
+      const name = document.getElementById('fName').value.trim();
+      const city = document.getElementById('fCity').value.trim();
+      const pkg = document.getElementById('fPkg').value;
+      const msg = currentLang === 'kz'
+        ? `Сәлеметсіз бе! Менің атым ${name}, қала: ${city}. Naceks Roblox Studio франшизасы бойынша (${pkg}) сөйлескім келеді.`
+        : `Здравствуйте! Меня зовут ${name}, город: ${city}. Интересует франшиза Naceks Roblox Studio (${pkg}).`;
+      window.open(`https://wa.me/77010271177?text=${encodeURIComponent(msg)}`, '_blank', 'noopener');
+    });
+
+    recalc();
+  </script>
+</body>
+</html>
